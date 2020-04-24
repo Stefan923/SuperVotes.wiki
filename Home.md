@@ -8,4 +8,4 @@ SuperVotes is the most useful plugin for Spigot servers, providing vote features
 
 ## Wiki Pages
 
-Commands and permissions: 
+Commands and permissions: [click](https://github.com/Stefan923/SuperVotes/wiki/Commands-&-Permissions)
