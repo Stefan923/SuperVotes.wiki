@@ -1,6 +1,6 @@
 # SuperVotes PlaceholderAPI
 
-Here are a list of SuperVotes's placeholders that you can use after installing the plugin. (You need PlaceholderAPI to use these placeholders)
+Here is a list of SuperVotes's placeholders that you can use after installing the plugin. (You need PlaceholderAPI to use these placeholders)
 
 | Placeholder | Description |
 | :---: | :---: |
