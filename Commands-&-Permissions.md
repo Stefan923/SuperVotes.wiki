@@ -1,6 +1,6 @@
 # SuperVotes Commands & Permissions
 
-Here are a list of SuperVotes commands that you can use after installing the plugin.
+Here is a list of SuperVotes commands that you can use after installing the plugin.
 
 | Command | Permission | Description |
 | :---: | :---: | :---: |
